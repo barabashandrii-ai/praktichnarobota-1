@@ -1,6 +1,6 @@
 package homework.h11;
 
-// base
+// advanced
 // https://leetcode.com/problems/majority-element/
 public class T2 {
   public static int majorityElement(int[] nums) {

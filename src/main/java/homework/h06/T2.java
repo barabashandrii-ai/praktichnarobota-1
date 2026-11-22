@@ -1,6 +1,6 @@
 package homework.h06;
 
-// base
+// advanced
 // https://leetcode.com/problems/valid-palindrome/
 public class T2 {
   public boolean isPalindrome(String s) {
